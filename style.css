@@ -1,0 +1,242 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fff;
+  color: #222;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 50px;
+  background: white;
+  position: sticky;
+  top: 0;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.logo {
+  font-weight: bold;
+  color: deeppink;
+  font-size: 20px;
+}
+
+nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #333;
+}
+
+.btn-nav {
+  background: deeppink;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 20px;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  padding: 60px;
+  align-items: center;
+}
+
+.hero-text h1 {
+  font-size: 40px;
+  color: deeppink;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  background: deeppink;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+}
+
+.hero-images {
+  position: relative;
+}
+
+.main-chef {
+  width: 300px;
+  border-radius: 20px;
+}
+
+.floating-chef {
+  width: 180px;
+  position: absolute;
+  bottom: -20px;
+  left: -60px;
+  border-radius: 15px;
+  border: 5px solid white;
+}
+
+/* TRUST BAR */
+.trust {
+  display: flex;
+  justify-content: space-around;
+  background: #ffe6f2;
+  padding: 20px;
+  font-weight: bold;
+}
+
+/* DISHES */
+.dishes {
+  padding: 60px;
+  text-align: center;
+}
+
+.dish-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.dish-card img {
+  width: 100%;
+  border-radius: 15px;
+}
+
+/* CHEF */
+.chef-section {
+  display: flex;
+  padding: 60px;
+  align-items: center;
+  gap: 40px;
+}
+
+.chef-section img {
+  width: 300px;
+  border-radius: 20px;
+}
+
+/* SERVICES */
+.catering {
+  text-align: center;
+  padding: 60px;
+  background: #fff0f7;
+}
+
+.services {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+/* TESTIMONIALS */
+.testimonials {
+  padding: 60px;
+  text-align: center;
+}
+
+.testimonial-box {
+  background: #f9f9f9;
+  padding: 20px;
+  margin: 10px auto;
+  max-width: 500px;
+  border-radius: 10px;
+}
+
+/* CTA */
+.cta {
+  text-align: center;
+  padding: 60px;
+  background: deeppink;
+  color: white;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #111;
+  color: white;
+}
+/* =========================
+   PREMIUM ANIMATIONS
+========================= */
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Fade-in animation */
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease;
+}
+
+.fade-in.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Hover lift effect */
+.dish-card,
+.testimonial-box,
+.services div {
+  transition: all 0.3s ease;
+}
+
+.dish-card:hover,
+.testimonial-box:hover,
+.services div:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* Button animation */
+.btn, .btn-nav {
+  transition: all 0.3s ease;
+}
+
+.btn:hover,
+.btn-nav:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+/* Image zoom effect */
+.dish-card img,
+.hero-images img,
+.chef-section img {
+  transition: transform 0.4s ease;
+}
+
+.dish-card img:hover,
+.hero-images img:hover,
+.chef-section img:hover {
+  transform: scale(1.05);
+}
+
+/* Sticky navbar upgrade */
+.navbar {
+  backdrop-filter: blur(10px);
+  background: rgba(255,255,255,0.85);
+  z-index: 999;
+}
+nav a {
+  position: relative;
+}
+
+nav a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  background: deeppink;
+  left: 0;
+  bottom: -5px;
+  transition: 0.3s;
+}
+
+nav a:hover::after {
+  width: 100%;
+}

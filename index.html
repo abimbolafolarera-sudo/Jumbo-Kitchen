@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jumbo Kitchen</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<script>
+const elements = document.querySelectorAll(
+  ".hero-text, .hero-images, .dish-card, .chef-section, .testimonial-box, .services, .cta"
+);
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("show");
+    }
+  });
+}, {
+  threshold: 0.1
+});
+
+elements.forEach(el => {
+  el.classList.add("fade-in");
+  observer.observe(el);
+});
+</script>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="logo">Jumbo Kitchen</div>
+
+  <nav>
+    <a href="#dishes">Dishes</a>
+    <a href="#chef">Chef</a>
+    <a href="#catering">Catering</a>
+    <a href="#testimonials">Reviews</a>
+    <a href="#book" class="btn-nav">Book Now</a>
+  </nav>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero">
+  <div class="hero-text">
+    <h1>Food Lovers Favourite Spot for Exquisite Meals</h1>
+    <p>Premium Nigerian cuisine crafted for you because you deserve it.</p>
+    <a href="#book" class="btn">Book Catering</a>
+  </div>
+
+  <div class="hero-images">
+    <img src="chef.jpg.jpeg" class="main-chef" alt="Chef">
+               <img src="chef.jpg2.jpeg" class="floating-chef" alt="Chef Cooking">
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<section class="trust">
+  <div>✔ 500+ Events Served</div>
+  <div>✔ Premium Catering Experience</div>
+  <div>✔ 5-Star Client Satisfaction</div>
+</section>
+
+<!-- SIGNATURE DISHES -->
+<section id="dishes" class="dishes">
+  <h2>Signature Dishes</h2>
+
+  <div class="dish-grid">
+    <div class="dish-card">
+      <img src="pancake..jpg">
+      <p>Fluffy Pancakes</p>
+    </div>
+
+    <div class="dish-card">
+      <img src="pancake.3.jpg">
+      <p>Classic Breakfast Stack</p>
+    </div>
+
+    <div class="dish-card">
+      <img src="pancake..jpg">
+      <p>Golden Pancake Delight</p>
+    </div>
+
+    <div class="dish-card">
+      <img src="pancake.3.jpg">
+      <p>Buttery Toast Special</p>
+    </div>
+  </div>
+</section>
+
+<!-- MEET THE CHEF -->
+<section id="chef" class="chef-section">
+  <div class="chef-text">
+    <h2>Meet the Chef</h2>
+    <p>
+      With years of culinary excellence, Chef Jumbo brings elegance, flavor,
+      and storytelling to every plate served.
+    </p>
+  </div>
+
+  <img src="chef.jpg.jpeg" alt="Chef">
+</section>
+
+<!-- CATERING SERVICES -->
+<section id="catering" class="catering">
+  <h2>Catering Services</h2>
+
+  <div class="services">
+    <div>Corporate Events</div>
+    <div>Private Dinners</div>
+    <div>Luxury Brunch Setups</div>
+    <div>Pre Order</div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials" class="testimonials">
+  <h2>What Clients Say</h2>
+
+  <div class="testimonial-box">
+    "Absolutely stunning food and presentation. My wedding was unforgettable!"
+    <span>— Grace Endurance</span>
+  </div>
+
+  <div class="testimonial-box">
+    "Professional, timely, and incredibly delicious meals."
+    <span>— Mr Paul</span>
+  </div>
+</section>
+
+<!-- BOOKING CTA -->
+<section id="book" class="cta">
+  <h2>Let’s Cater Your Next Event</h2>
+  <p>Luxury dining experience tailored for you.</p>
+  <a href="#" class="btn">Book Now</a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 Jumbo Kitchen. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
+       
